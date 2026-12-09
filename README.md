@@ -33,6 +33,8 @@ A full-stack application demonstrating Scalekit's organization switching capabil
 ### 2. Configure Environment
 
 ```bash
+git clone https://github.com/scalekit-inc/Nextjs-Django-Org-Switcher-Example.git
+cd Nextjs-Django-Org-Switcher-Example
 cd backend
 cp .env.example .env
 ```
@@ -40,7 +42,7 @@ cp .env.example .env
 Edit `.env` with your Scalekit credentials:
 
 ```
-SCALEKIT_ENV_URL=https://your-env.scalekit.com
+SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.com
 SCALEKIT_CLIENT_ID=your_client_id
 SCALEKIT_CLIENT_SECRET=your_client_secret
 SCALEKIT_REDIRECT_URI=http://localhost:3000/auth/callback
@@ -290,4 +292,4 @@ Solution: Upgrade to Python 3.10 or later. The Scalekit SDK uses union type synt
 ## Learn More
 
 - [Scalekit Documentation](https://docs.scalekit.com)
-- [Organization Switching Guide](https://docs.scalekit.com/authenticate/manage-users-orgs/organization-switching)
+- [Organization Switching Guide](https://docs.scalekit.com/authenticate/manage-users-orgs/organization-switching/)

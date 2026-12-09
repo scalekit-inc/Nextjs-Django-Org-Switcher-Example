@@ -34,7 +34,7 @@ class ScalekitClient:
         """
         Initialize Scalekit client using official SDK.
         """
-        self.domain = settings.SCALEKIT_ENV_URL
+        self.domain = settings.SCALEKIT_ENVIRONMENT_URL
         self.client_id = settings.SCALEKIT_CLIENT_ID
         self.client_secret = settings.SCALEKIT_CLIENT_SECRET
         self.redirect_uri = settings.SCALEKIT_REDIRECT_URI
@@ -42,7 +42,7 @@ class ScalekitClient:
 
         # Validate required settings
         if not self.domain:
-            raise ValueError("SCALEKIT_ENV_URL is not set.")
+            raise ValueError("SCALEKIT_ENVIRONMENT_URL is not set.")
         if not self.client_id:
             raise ValueError("SCALEKIT_CLIENT_ID is not set.")
         if not self.client_secret:
